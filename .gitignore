@@ -1,0 +1,6 @@
+
+.venv/
+__pycache__/
+*.pyc
+output/filtered_audio/
+.streamlit/secrets.toml
